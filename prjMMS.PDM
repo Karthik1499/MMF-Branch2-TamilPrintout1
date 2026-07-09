@@ -1,0 +1,347 @@
+[Root]
+Most Recent Package=MMS Setup Package
+
+
+[Package|Dep File 1|Root]
+SubWizProgID=PDWizard.DepPkgSubWiz
+BuildFolder=C:\KarthiKN\Personal\Midintt Software\VB\MMS\Package
+
+[Package|Dep File 1|Configure DAO ISAMs]
+Applicable=No
+
+[Package|Dep File 1|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|Dep File 1|Files Found]
+
+[Package|Dep File 1|Files Released]
+
+[Package|Dep File 1|Missing Dependency Information]
+C:\Windows\SysWOW64\MSDERUN.DLL=
+C:\Program Files (x86)\Microsoft Visual Studio\VIntDev98\bin\DTCRT.DLL=
+C:\Windows\SysWOW64\msstdfmt.dll=
+C:\Program Files (x86)\Common Files\DESIGNER\MSDE.DLL=
+C:\Windows\SysWOW64\MSDBRPT.DLL=
+C:\Program Files (x86)\Common Files\microsoft shared\DAO\dao360.dll=
+C:\Program Files (x86)\Common Files\System\ado\msadomd.dll=
+
+[Package|Dep File 1|Out-of-Date Dependency Information]
+C:\Windows\SysWOW64\msbind.dll=
+C:\Windows\SysWOW64\Comct332.ocx=
+C:\Windows\SysWOW64\msmask32.ocx=
+C:\Windows\SysWOW64\mschrt20.ocx=
+C:\Windows\SysWOW64\Mscomct2.ocx=
+C:\Windows\SysWOW64\MSCOMCTL.OCX=
+C:\Windows\SysWOW64\comdlg32.ocx=
+C:\Windows\SysWOW64\msflxgrd.ocx=
+C:\Windows\SysWOW64\Tabctl32.ocx=
+
+[Package|Dep File 1|Files Added]
+
+[Package|Dep File 1|Files Removed]
+
+[Package|Dep File 1|Files In Project]
+C:\KarthiKN\Personal\Midintt Software\VB\MMS\MMS.exe=Yes
+C:\Windows\System32\msvbvm60.dll=Yes
+C:\Windows\System32\oleaut32.dll=Yes
+C:\Windows\System32\olepro32.dll=Yes
+C:\Windows\System32\asycfilt.dll=Yes
+C:\Windows\System32\stdole2.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files (x86)\Common Files\System\ado\msadomd.dll=Yes
+C:\Program Files (x86)\Common Files\microsoft shared\DAO\dao360.dll=Yes
+C:\Windows\SysWOW64\MSDBRPT.DLL=Yes
+C:\Program Files (x86)\Common Files\DESIGNER\MSDE.DLL=Yes
+C:\Windows\SysWOW64\MSRDC20.OCX=Yes
+C:\Windows\SysWOW64\MSRDO20.DLL=Yes
+C:\Windows\SysWOW64\RDOCURS.DLL=Yes
+C:\Windows\SysWOW64\Tabctl32.ocx=Yes
+C:\Windows\SysWOW64\msflxgrd.ocx=Yes
+C:\Windows\SysWOW64\comdlg32.ocx=Yes
+C:\Windows\SysWOW64\MSCOMCTL.OCX=Yes
+C:\Windows\SysWOW64\Mscomct2.ocx=Yes
+C:\Windows\SysWOW64\MSINET.OCX=Yes
+C:\Windows\SysWOW64\RICHTX32.OCX=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=Yes
+C:\Windows\SysWOW64\mschrt20.ocx=Yes
+C:\Windows\SysWOW64\MSWINSCK.OCX=Yes
+C:\Windows\SysWOW64\MSMAPI32.OCX=Yes
+C:\Windows\SysWOW64\MCI32.OCX=Yes
+C:\Windows\SysWOW64\PICCLP32.OCX=Yes
+C:\Windows\SysWOW64\SYSINFO.OCX=Yes
+C:\Windows\SysWOW64\MSCOMM32.OCX=Yes
+C:\Windows\SysWOW64\msmask32.ocx=Yes
+C:\Windows\SysWOW64\MSDATGRD.OCX=Yes
+C:\Windows\SysWOW64\msstdfmt.dll=Yes
+C:\Windows\SysWOW64\MSDATLST.OCX=Yes
+C:\Windows\SysWOW64\Comct332.ocx=Yes
+C:\Windows\SysWOW64\MSADODC.OCX=Yes
+C:\Windows\SysWOW64\MSHFLXGD.OCX=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VIntDev98\bin\DTCRT.DLL=Yes
+C:\Windows\SysWOW64\MSDERUN.DLL=Yes
+C:\Windows\SysWOW64\msbind.dll=Yes
+C:\Program Files (x86)\Common Files\System\ado\msado15.dll=Yes
+C:\Program Files (x86)\Common Files\System\ado\msador15.dll=Yes
+C:\Windows\SysWOW64\odbc32.dll=Yes
+
+[Package|Dep File 1|Configure Registry Files]
+Applicable=No
+
+[Package|Dep File 1|Configure Remote Servers]
+Applicable=No
+
+[Package|Dep File 1|Install Locations]
+C:\KarthiKN\Personal\Midintt Software\VB\MMS\MMS.exe=$(AppPath)
+C:\Windows\System32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Windows\System32\oleaut32.dll=$(WinSysPathSysFile)
+C:\Windows\System32\olepro32.dll=$(WinSysPathSysFile)
+C:\Windows\System32\asycfilt.dll=$(WinSysPathSysFile)
+C:\Windows\System32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Common Files\System\ado\msadomd.dll=$(WinSysPath)
+C:\Program Files (x86)\Common Files\microsoft shared\DAO\dao360.dll=$(WinSysPath)
+C:\Windows\SysWOW64\MSDBRPT.DLL=$(WinSysPath)
+C:\Program Files (x86)\Common Files\DESIGNER\MSDE.DLL=$(WinSysPath)
+C:\Windows\SysWOW64\MSRDC20.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\MSRDO20.DLL=$(WinSysPath)
+C:\Windows\SysWOW64\RDOCURS.DLL=$(WinSysPath)
+C:\Windows\SysWOW64\Tabctl32.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\msflxgrd.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\comdlg32.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\MSCOMCTL.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\Mscomct2.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\MSINET.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\RICHTX32.OCX=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=$(WinSysPathSysFile)
+C:\Windows\SysWOW64\mschrt20.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\MSWINSCK.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\MSMAPI32.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\MCI32.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\PICCLP32.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\SYSINFO.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\MSCOMM32.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\msmask32.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\MSDATGRD.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\msstdfmt.dll=$(WinSysPath)
+C:\Windows\SysWOW64\MSDATLST.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\Comct332.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\MSADODC.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\MSHFLXGD.OCX=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VIntDev98\bin\DTCRT.DLL=$(WinSysPath)
+C:\Windows\SysWOW64\MSDERUN.DLL=$(WinSysPath)
+C:\Windows\SysWOW64\msbind.dll=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\Windows\System32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\Program Files (x86)\Common Files\System\ado\msado15.dll=$(CommonFilesSys)\ADO
+C:\Program Files (x86)\Common Files\System\ado\msador15.dll=$(CommonFilesSys)\ADO
+C:\Windows\SysWOW64\odbc32.dll=$(WinSysPathSysFile)
+
+[Package|Dep File 1|Configure Shared Files]
+Applicable=Yes
+C:\KarthiKN\Personal\Midintt Software\VB\MMS\MMS.exe=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=No
+
+[Package|Dep File 1|Distribution]
+Type=multi
+Size=1.44 MB
+Title=MMS
+
+[Package|Dep File 1|IconGroups]
+Group0=MMS
+PrivateGroup0=True
+Parent0=$(Programs)
+
+[Package|Dep File 1|MMS]
+Icon1=MMS.exe
+Title1=MMS
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|Dep File 1|DepFile]
+DepCabFile=MMS.CAB
+DepCabRun=MMS.INF
+
+[Package|Dep File 1|Package]
+PackageFolder=C:\KarthiKN\Personal\Midintt Software\VB\MMS\Package
+ProjectFolder=C:\KarthiKN\Personal\Midintt Software\VB\MMS
+ServerSideCab=
+File1=C:\KarthiKN\Personal\Midintt Software\VB\MMS\Package\MMS.DEP
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz
+
+
+[Package|MMS Setup Package|Root]
+SubWizProgID=PDWizard.SetupPkgSubWiz
+BuildFolder=C:\KarthiKN\Personal\Midintt Software\VB\MMS\Package
+
+[Package|MMS Setup Package|Configure DAO ISAMs]
+Applicable=No
+
+[Package|MMS Setup Package|Configure DAO ODBC]
+JetWorkspace=
+ODBCDirect=
+
+[Package|MMS Setup Package|Files Found]
+
+[Package|MMS Setup Package|Files Released]
+
+[Package|MMS Setup Package|Missing Dependency Information]
+C:\Windows\SysWOW64\MSDERUN.DLL=
+C:\Program Files (x86)\Microsoft Visual Studio\VIntDev98\bin\DTCRT.DLL=
+C:\Windows\SysWOW64\msstdfmt.dll=
+C:\Program Files (x86)\Common Files\DESIGNER\MSDE.DLL=
+C:\Windows\SysWOW64\MSDBRPT.DLL=
+C:\Program Files (x86)\Common Files\microsoft shared\DAO\dao360.dll=
+C:\Program Files (x86)\Common Files\System\ado\msadomd.dll=
+
+[Package|MMS Setup Package|Out-of-Date Dependency Information]
+C:\Windows\SysWOW64\msbind.dll=
+C:\Windows\SysWOW64\Comct332.ocx=
+C:\Windows\SysWOW64\msmask32.ocx=
+C:\Windows\SysWOW64\mschrt20.ocx=
+C:\Windows\SysWOW64\Mscomct2.ocx=
+C:\Windows\SysWOW64\MSCOMCTL.OCX=
+C:\Windows\SysWOW64\comdlg32.ocx=
+C:\Windows\SysWOW64\msflxgrd.ocx=
+C:\Windows\SysWOW64\Tabctl32.ocx=
+
+[Package|MMS Setup Package|Files Added]
+C:\KarthiKN\Personal\Midintt Software\VB\MMS\MMS2003.mdb=
+
+[Package|MMS Setup Package|Files Removed]
+
+[Package|MMS Setup Package|Files In Project]
+C:\KarthiKN\Personal\Midintt Software\VB\MMS\MMS.exe=Yes
+C:\Windows\System32\msvbvm60.dll=Yes
+C:\Windows\System32\oleaut32.dll=Yes
+C:\Windows\System32\olepro32.dll=Yes
+C:\Windows\System32\asycfilt.dll=Yes
+C:\Windows\System32\stdole2.tlb=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=Yes
+C:\Program Files (x86)\Common Files\System\ado\msadomd.dll=Yes
+C:\Program Files (x86)\Common Files\microsoft shared\DAO\dao360.dll=Yes
+C:\Windows\SysWOW64\MSDBRPT.DLL=Yes
+C:\Program Files (x86)\Common Files\DESIGNER\MSDE.DLL=Yes
+C:\Windows\SysWOW64\MSRDC20.OCX=Yes
+C:\Windows\SysWOW64\MSRDO20.DLL=Yes
+C:\Windows\SysWOW64\RDOCURS.DLL=Yes
+C:\Windows\SysWOW64\Tabctl32.ocx=Yes
+C:\Windows\SysWOW64\msflxgrd.ocx=Yes
+C:\Windows\SysWOW64\comdlg32.ocx=Yes
+C:\Windows\SysWOW64\MSCOMCTL.OCX=Yes
+C:\Windows\SysWOW64\Mscomct2.ocx=Yes
+C:\Windows\SysWOW64\MSINET.OCX=Yes
+C:\Windows\SysWOW64\RICHTX32.OCX=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=Yes
+C:\Windows\SysWOW64\mschrt20.ocx=Yes
+C:\Windows\SysWOW64\MSWINSCK.OCX=Yes
+C:\Windows\SysWOW64\MSMAPI32.OCX=Yes
+C:\Windows\SysWOW64\MCI32.OCX=Yes
+C:\Windows\SysWOW64\PICCLP32.OCX=Yes
+C:\Windows\SysWOW64\SYSINFO.OCX=Yes
+C:\Windows\SysWOW64\MSCOMM32.OCX=Yes
+C:\Windows\SysWOW64\msmask32.ocx=Yes
+C:\Windows\SysWOW64\MSDATGRD.OCX=Yes
+C:\Windows\SysWOW64\msstdfmt.dll=Yes
+C:\Windows\SysWOW64\MSDATLST.OCX=Yes
+C:\Windows\SysWOW64\Comct332.ocx=Yes
+C:\Windows\SysWOW64\MSADODC.OCX=Yes
+C:\Windows\SysWOW64\MSHFLXGD.OCX=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VIntDev98\bin\DTCRT.DLL=Yes
+C:\Windows\SysWOW64\MSDERUN.DLL=Yes
+C:\Windows\SysWOW64\msbind.dll=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=Yes
+C:\Windows\System32\VB6STKIT.DLL=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=Yes
+C:\KarthiKN\Personal\Midintt Software\VB\MMS\MMS2003.mdb=Yes
+
+[Package|MMS Setup Package|Configure Registry Files]
+Applicable=No
+
+[Package|MMS Setup Package|Configure Remote Servers]
+Applicable=No
+
+[Package|MMS Setup Package|Install Locations]
+C:\KarthiKN\Personal\Midintt Software\VB\MMS\MMS.exe=$(AppPath)
+C:\Windows\System32\msvbvm60.dll=$(WinSysPathSysFile)
+C:\Windows\System32\oleaut32.dll=$(WinSysPathSysFile)
+C:\Windows\System32\olepro32.dll=$(WinSysPathSysFile)
+C:\Windows\System32\asycfilt.dll=$(WinSysPathSysFile)
+C:\Windows\System32\stdole2.tlb=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\COMCAT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Common Files\System\ado\msadomd.dll=$(WinSysPath)
+C:\Program Files (x86)\Common Files\microsoft shared\DAO\dao360.dll=$(WinSysPath)
+C:\Windows\SysWOW64\MSDBRPT.DLL=$(WinSysPath)
+C:\Program Files (x86)\Common Files\DESIGNER\MSDE.DLL=$(WinSysPath)
+C:\Windows\SysWOW64\MSRDC20.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\MSRDO20.DLL=$(WinSysPath)
+C:\Windows\SysWOW64\RDOCURS.DLL=$(WinSysPath)
+C:\Windows\SysWOW64\Tabctl32.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\msflxgrd.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\comdlg32.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\MSCOMCTL.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\Mscomct2.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\MSINET.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\RICHTX32.OCX=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\RICHED32.DLL=$(WinSysPathSysFile)
+C:\Windows\SysWOW64\mschrt20.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\MSWINSCK.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\MSMAPI32.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\MCI32.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\PICCLP32.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\SYSINFO.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\MSCOMM32.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\msmask32.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\MSDATGRD.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\msstdfmt.dll=$(WinSysPath)
+C:\Windows\SysWOW64\MSDATLST.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\Comct332.ocx=$(WinSysPath)
+C:\Windows\SysWOW64\MSADODC.OCX=$(WinSysPath)
+C:\Windows\SysWOW64\MSHFLXGD.OCX=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VIntDev98\bin\DTCRT.DLL=$(WinSysPath)
+C:\Windows\SysWOW64\MSDERUN.DLL=$(WinSysPath)
+C:\Windows\SysWOW64\msbind.dll=$(WinSysPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=$(AppPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP.EXE=$(AppPath)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\SETUP1.EXE=$(WinPath)
+C:\Windows\System32\VB6STKIT.DLL=$(WinSysPathSysFile)
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\ST6UNST.EXE=$(WinPath)
+C:\KarthiKN\Personal\Midintt Software\VB\MMS\MMS2003.mdb=$(AppPath)
+
+[Package|MMS Setup Package|Configure Shared Files]
+Applicable=Yes
+C:\KarthiKN\Personal\Midintt Software\VB\MMS\MMS.exe=Yes
+C:\Program Files (x86)\Microsoft Visual Studio\VB98\Wizards\PDWizard\Redist\MDAC_TYP.EXE=Yes
+C:\KarthiKN\Personal\Midintt Software\VB\MMS\MMS2003.mdb=Yes
+
+[Package|MMS Setup Package|Distribution]
+Type=single
+Size=1.44 MB
+Title=MMS
+
+[Package|MMS Setup Package|IconGroups]
+Group0=MMS
+PrivateGroup0=True
+Parent0=$(Programs)
+
+[Package|MMS Setup Package|MMS]
+Icon1=MMS.exe
+Title1=MMS
+StartIn1=$(AppPath)
+Key1=Icon1
+
+[Package|MMS Setup Package|Package]
+PackageFolder=C:\KarthiKN\Personal\Midintt Software\VB\MMS\Package
+ProjectFolder=C:\KarthiKN\Personal\Midintt Software\VB\MMS
+ServerSideCab=
+File1=C:\KarthiKN\Personal\Midintt Software\VB\MMS\Package\setup.exe
+File2=C:\KarthiKN\Personal\Midintt Software\VB\MMS\Package\Setup.Lst
+File3=C:\KarthiKN\Personal\Midintt Software\VB\MMS\Package\MMS.CAB
+Handler1=PDWizard.FolderDplySubWiz
+Handler2=PDWizard.WebPostDplySubWiz

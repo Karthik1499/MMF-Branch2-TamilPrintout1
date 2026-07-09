@@ -1,0 +1,8 @@
+Line 34: Class MSComctlLib.ListView of control lvCustomerDetsTam was not a loaded control class.
+Line 61: Class MSComctlLib.ListView of control lvCustomerDets was not a loaded control class.
+Line 242: Class INKEDLibCtl.InkEdit of control inkFName was not a loaded control class.
+Line 250: Class INKEDLibCtl.InkEdit of control inkLName was not a loaded control class.
+Line 258: Class INKEDLibCtl.InkEdit of control inkAdd1 was not a loaded control class.
+Line 266: Class INKEDLibCtl.InkEdit of control inkAdd2 was not a loaded control class.
+Line 274: Class INKEDLibCtl.InkEdit of control inkAdd3 was not a loaded control class.
+Line 282: Class INKEDLibCtl.InkEdit of control inkCity was not a loaded control class.

@@ -1,0 +1,88 @@
+
+
+
+
+
+
+                                                   MuthuMani Finance Reports
+
+                                                             Ledger - Report
+
+                             OrderDate:    CustFirstName:
+                   OrderId:                                    Address1:      Int
+                                                                                   ItemDesc:                   Close Date              Amount
+                                                                                                                          Qty   Wt
+                   M
+                      5555     05/06/2013
+                                           Radha                                                                          8           8000
+                                                                36, Nrv Naidu       mattal.E,mattal.S,                         3.4
+                                                                Layout              stud
+                                                                 N.K.Palayam
+                                            Mani
+                   M
+                      8202     04/06/2013
+                                           Mohan                                                                          2           3800
+                                                                20A, Bharath
+                                                                Nagar
+                                                                              48    stud                      05/06/2013       1.9
+                                                                 N.K.Palayam
+                                            Kalyanasundram
+                   M
+                      8203     26/11/2012
+                                           Nandini                                                                        1           2570
+                                                                9, Thachan
+                                                                Thottam
+                                                                              37    ring                      05/06/2013       1.3
+                                                                 N.K.Palayam
+                                            Sakthivel
+                   M
+                      8204     26/11/2012
+                                           Gunasekaran                                                                    1           2055
+                                                                5, Nkg Nagar        ring                                       0.95
+                                            Murugesh             N.K.Palayam
+
+                   M
+                      8205     04/06/2013
+                                           Akilan                                                                         2           500
+                                                                35,
+                                                                Vivekananda
+                                                                Steet
+                                                                              6     anchlet                   04/06/2013       24
+                                                                 N.K.Palayam
+
+                                            Subramaniam
+                   M
+                      8206     27/11/2012
+                                           Vadivu                                                                         2           5000
+                                                                10, Thachan         stud                                       2.8
+                                                                Thottam
+                                                                 N.K.Palayam
+                                            Rajendran
+                   M
+                      8207     27/11/2012
+                                           Ganesan                                                                        1           1700
+                                                                1, Thiruvika        arna                                       104
+                                                                Nagar
+                                                                 N.K.Palayam
+                                            Gurusamy
+                   M
+                      8208     27/11/2012
+                                           Ganesan                                                                        1           2055
+                                                                1, Thiruvika        dollor                                     1
+                                                                Nagar
+                                                                 N.K.Palayam
+                                            Gurusamy
+                   M
+                      8209     04/06/2013
+                                           Valli                                                                          1           500
+                                                                14, Angammal
+                                                                Lay Out
+                                                                              7     mookuthi                  04/06/2013       0.35
+                                                                 N.K.Palayam
+                                            Radakrishnan
+
+
+
+
+
+

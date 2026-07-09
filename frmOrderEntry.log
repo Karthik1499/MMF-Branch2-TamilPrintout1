@@ -1,0 +1,8 @@
+Line 54: Class Crystal.CrystalReport of control CrystalReport1 was not a loaded control class.
+Line 281: Class MSComCtl2.DTPicker of control dtpCloseDate was not a loaded control class.
+Line 293: Class MSMask.MaskEdBox of control meboxInt was not a loaded control class.
+Line 316: Class MSMask.MaskEdBox of control meBoxAmtRec was not a loaded control class.
+Line 711: Class MSComCtl2.DTPicker of control dtpOrdDate was not a loaded control class.
+Line 920: Class MSMask.MaskEdBox of control meboxPrinciple was not a loaded control class.
+Line 945: Class MSComctlLib.ListView of control lvOrderList was not a loaded control class.
+Line 1097: Class MSComctlLib.ListView of control lvCustomerList was not a loaded control class.
